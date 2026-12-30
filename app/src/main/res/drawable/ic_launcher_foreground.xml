@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Fiber route line -->
+    <path
+        android:strokeColor="#0E8A7D"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24,72 L44,54 L64,58 L84,36" />
+    <!-- Optical pulse glow -->
+    <path
+        android:fillColor="#E67E22"
+        android:pathData="M54,44 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- Fault lightning / cut mark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,39 L50,45 H54 L53,50 L58,44 H54 Z" />
+    <!-- Start and End nodes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,72 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#0E8A7D"
+        android:pathData="M24,72 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84,36 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#E67E22"
+        android:pathData="M84,36 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Signal arcs -->
+    <path
+        android:strokeColor="#F5B041"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M43,35 A15,15 0 0,1 65,35" />
+</vector>
